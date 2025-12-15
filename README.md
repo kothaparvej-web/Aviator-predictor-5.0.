@@ -1,1 +1,1 @@
-# Aviator-predictor-5.0.
+Placeholder project.
